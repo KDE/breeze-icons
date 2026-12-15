@@ -1,21 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="22" height="22">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
     <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
-        color:#31363b;
+        color:#232629;
       }
-      .ColorScheme-Background {
-        color:#eff0f1;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      .ColorScheme-ButtonText {
-        color:#31363b;
+      .ColorScheme-PositiveText {
+        color:#27ae60;
       }
     </style>
-    <g id="22-22-input-keyboard-virtual-on" transform="translate(16,42.000007) translate(-16,-42)">
-        <path class="ColorScheme-Text" transform="translate(0,-1030.3622)" d="m2 1038.3622v11h18v-11zm1 1h16v1h-16zm0 2h16v7h-16zm1 1v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm-12 2v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm3 0v1h2v-1zm-12 2v1h2v-1zm3 0v1h8v-1zm9 0v1h2v-1z" fill="currentColor"/>
-        <path d="M 4.5,2 A 2.4999997,2.4999855 0 0 0 2,4.5 2.4999997,2.4999855 0 0 0 4.5,7 2.4999997,2.4999855 0 0 0 7,4.5 2.4999997,2.4999855 0 0 0 4.5,2 Z" fill="#11d116"/>
-        <rect width="22" height="22" fill="none"/>
-    </g>
+    <path class="ColorScheme-Text" d="M2 5v11h11a4 4 0 0 1 .127-1H3V8h16v4.536a4 4 0 0 1 1 .818V5zM3 6h16v1H3zM4 9v1h2v-1zM7 9v1h2v-1zM10 9v1h2v-1zM13 9v1h2v-1zM16 9v1h2v-1zM4 11v1h2v-1zM7 11v1h2v-1zM10 11v1h2v-1zM13 11v1h2v-1zM16 11v1h2v-1zM4 13v1h2v-1zM7 13v1h6v-1z" fill="currentColor"/>
+    <circle class="ColorScheme-PositiveText" cx="17" cy="16" r="3" fill="currentColor"/>
 </svg>
