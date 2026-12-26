@@ -72,7 +72,7 @@ static void checkForDuplicates(const QString &fileName)
 }
 
 /**
- * Validate the XML, dies on errors.
+ * Validate the XML and check that there is at most one style element, dies on errors.
  * @param fileName file to validate
  */
 static void validateXml(const QString &fileName)
@@ -83,11 +83,20 @@ static void validateXml(const QString &fileName)
         qFatal() << "failed to open" << in.fileName() << "for XML validation";
     }
     QXmlStreamReader xml(&in);
+    int styleElements = 0;
     while (!xml.atEnd()) {
         xml.readNext();
+        if (xml.isStartElement() && xml.name() == QLatin1String("style")) {
+            ++styleElements;
+        }
     }
     if (xml.hasError()) {
         qFatal() << "XML error " << xml.errorString() << "in file" << in.fileName() << "at line" << xml.lineNumber();
+    }
+
+    // KSvg and KIconLoader only replace one style element with the current colors, a second one could override them
+    if (styleElements > 1) {
+        qFatal() << "file" << fileName << "has more than one style element";
     }
 }
 
