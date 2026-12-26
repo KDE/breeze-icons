@@ -158,7 +158,6 @@ int main(int argc, char **argv)
             reader.setNamespaceProcessing(false);
             QByteArray outputData;
             QXmlStreamWriter writer(&outputData);
-            writer.setAutoFormatting(true);
 
             while (!reader.atEnd() && !reader.hasError() && !writer.hasError()) {
                 reader.readNext();
